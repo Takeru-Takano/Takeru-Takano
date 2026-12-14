@@ -1,16 +1,13 @@
-## Hi there 👋
+## ⬛ Education
 
-<!--
-**Takeru-Takano/Takeru-Takano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* Apr. 2022 ~ Mar. 2027： 茨城高専　機械系
+* Apr. 2027 ~ Mar. 2029： 茨城高専　専攻科　機械系
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⬛ Certificates
+
+* 基本情報処理技術者 (Aug. 2026)
+
+
+<br>
